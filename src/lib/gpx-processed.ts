@@ -98555,5 +98555,240 @@ export const gpxSummaries: Record<string, GpxSummary> = {
         ]
       }
     }
+  },
+  "afternoon-run-21207136568": {
+    "id": "afternoon-run-21207136568",
+    "name": "Afternoon Run ☀️",
+    "stats": {
+      "name": "Afternoon Run ☀️",
+      "distanceKm": 4.989,
+      "movingSec": 1727,
+      "elapsedSec": 2132,
+      "paceSecPerKm": 346,
+      "elevationM": 52,
+      "avgHr": 134,
+      "startTime": "2026-12-02T20:47:59.000Z",
+      "endTime": "2026-12-02T21:23:31.000Z",
+      "startLat": 40.672756,
+      "startLon": -73.959201,
+      "meanLat": 40.669872,
+      "meanLon": -73.965507,
+      "bbox": {
+        "minLat": 40.663243,
+        "maxLat": 40.674363,
+        "minLon": -73.969776,
+        "maxLon": -73.958875
+      },
+      "paceSamples": [
+        344.83711827437696,
+        362.57537604167476,
+        356.1512942206926,
+        341.5275479810773,
+        326.0739043781718,
+        448.1932880528494,
+        355.6068358600725,
+        339.9242170404226,
+        315.7178961516431,
+        319.35667392516615,
+        301.883919328827,
+        365.43038752611784,
+        333.82024790411185,
+        341.06790106815504,
+        374.1338354386453,
+        320.2212754797742,
+        266.57960602417234,
+        307.00804069697193,
+        314.6316292283216,
+        409.3655882175192,
+        352.47067989985254,
+        425.42017864347696,
+        478.8560935714933,
+        417.9755055219764,
+        377.59939621574046,
+        360.09126933814883,
+        387.76269217186933,
+        312.152758950323
+      ],
+      "paceSampleDetails": [
+        {
+          "paceSecPerKm": 344.83711827437696,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 3
+        },
+        {
+          "paceSecPerKm": 362.57537604167476,
+          "lowSpeedSec": 3,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 356.1512942206926,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 1
+        },
+        {
+          "paceSecPerKm": 341.5275479810773,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 326.0739043781718,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 448.1932880528494,
+          "lowSpeedSec": 19,
+          "skippedBeforeSec": 40
+        },
+        {
+          "paceSecPerKm": 355.6068358600725,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 339.9242170404226,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 315.7178961516431,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 319.35667392516615,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 301.883919328827,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 365.43038752611784,
+          "lowSpeedSec": 8,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 333.82024790411185,
+          "lowSpeedSec": 2,
+          "skippedBeforeSec": 1
+        },
+        {
+          "paceSecPerKm": 341.06790106815504,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 374.1338354386453,
+          "lowSpeedSec": 6,
+          "skippedBeforeSec": 144
+        },
+        {
+          "paceSecPerKm": 320.2212754797742,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 266.57960602417234,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 307.00804069697193,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 314.6316292283216,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 1
+        },
+        {
+          "paceSecPerKm": 409.3655882175192,
+          "lowSpeedSec": 2,
+          "skippedBeforeSec": 66
+        },
+        {
+          "paceSecPerKm": 352.47067989985254,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 425.42017864347696,
+          "lowSpeedSec": 9,
+          "skippedBeforeSec": 1
+        },
+        {
+          "paceSecPerKm": 478.8560935714933,
+          "lowSpeedSec": 13,
+          "skippedBeforeSec": 1
+        },
+        {
+          "paceSecPerKm": 417.9755055219764,
+          "lowSpeedSec": 1,
+          "skippedBeforeSec": 34
+        },
+        {
+          "paceSecPerKm": 377.59939621574046,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 360.09126933814883,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 2
+        },
+        {
+          "paceSecPerKm": 387.76269217186933,
+          "lowSpeedSec": 2,
+          "skippedBeforeSec": 110
+        },
+        {
+          "paceSecPerKm": 312.152758950323,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 1
+        }
+      ],
+      "hrZoneSec": [
+        1278,
+        331,
+        104,
+        14
+      ],
+      "pbElapsedPaceSecPerKm": {
+        "400m": 280.36896175282266,
+        "1K": 324.1861492894209
+      },
+      "pbQuality": {
+        "repeatedShare": 0,
+        "movingShare": 0.8100375234521576,
+        "maxSegmentKph": 16.199999999999815,
+        "hasTeleportGap": false
+      },
+      "activityType": "running",
+      "geo": {
+        "status": "nominatim",
+        "label": {
+          "countryCode": "US",
+          "country": "United States",
+          "stateCode": "NY",
+          "state": "New York",
+          "county": "Kings County",
+          "city": "Brooklyn"
+        },
+        "split": [
+          {
+            "countryCode": "US",
+            "country": "United States",
+            "stateCode": "NY",
+            "state": "New York",
+            "city": "Brooklyn",
+            "minutes": 28
+          }
+        ]
+      }
+    }
   }
 };
