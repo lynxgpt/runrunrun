@@ -98790,5 +98790,246 @@ export const gpxSummaries: Record<string, GpxSummary> = {
         ]
       }
     }
+  },
+  "morning-run-21227125864": {
+    "id": "morning-run-21227125864",
+    "name": "Morning Run ☁️",
+    "stats": {
+      "name": "Morning Run ☁️",
+      "distanceKm": 4.405,
+      "movingSec": 1748,
+      "elapsedSec": 2089,
+      "paceSecPerKm": 397,
+      "elevationM": 50,
+      "avgHr": 132,
+      "startTime": "2026-12-04T14:03:27.000Z",
+      "endTime": "2026-12-04T14:38:16.000Z",
+      "startLat": 40.67266,
+      "startLon": -73.958457,
+      "meanLat": 40.671328,
+      "meanLon": -73.966295,
+      "bbox": {
+        "minLat": 40.667885,
+        "maxLat": 40.672986,
+        "minLon": -73.972088,
+        "maxLon": -73.957505
+      },
+      "paceSamples": [
+        390.9389551484508,
+        380.5652976994464,
+        383.2056247958699,
+        442.4542892923136,
+        422.5464729972419,
+        408.5193803806492,
+        397.36009562368747,
+        365.33987167822784,
+        378.2990838110117,
+        404.4594952091772,
+        356.6094835259856,
+        405.49112207044396,
+        411.7490545682603,
+        406.7478905539258,
+        415.58848069831635,
+        433.2797351106615,
+        399.035165493939,
+        388.09825393153915,
+        378.83648981644876,
+        448.776166935354,
+        426.72526081923735,
+        397.5843758926274,
+        377.3501434539171,
+        449.5234233261985,
+        404.3407078761754,
+        384.9259708602651,
+        384.1260997924095,
+        431.6787803069543,
+        382.71595900908017
+      ],
+      "paceSampleDetails": [
+        {
+          "paceSecPerKm": 390.9389551484508,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 380.5652976994464,
+          "lowSpeedSec": 2,
+          "skippedBeforeSec": 303
+        },
+        {
+          "paceSecPerKm": 383.2056247958699,
+          "lowSpeedSec": 4,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 442.4542892923136,
+          "lowSpeedSec": 9,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 422.5464729972419,
+          "lowSpeedSec": 2,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 408.5193803806492,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 397.36009562368747,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 1
+        },
+        {
+          "paceSecPerKm": 365.33987167822784,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 378.2990838110117,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 18
+        },
+        {
+          "paceSecPerKm": 404.4594952091772,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 356.6094835259856,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 405.49112207044396,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 1
+        },
+        {
+          "paceSecPerKm": 411.7490545682603,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 406.7478905539258,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 415.58848069831635,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 433.2797351106615,
+          "lowSpeedSec": 4,
+          "skippedBeforeSec": 17
+        },
+        {
+          "paceSecPerKm": 399.035165493939,
+          "lowSpeedSec": 2,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 388.09825393153915,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 378.83648981644876,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 448.776166935354,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 426.72526081923735,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 1
+        },
+        {
+          "paceSecPerKm": 397.5843758926274,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 377.3501434539171,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 449.5234233261985,
+          "lowSpeedSec": 5,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 404.3407078761754,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 384.9259708602651,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 384.1260997924095,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 431.6787803069543,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 382.71595900908017,
+          "lowSpeedSec": 2,
+          "skippedBeforeSec": 0
+        }
+      ],
+      "hrZoneSec": [
+        1470,
+        229,
+        49,
+        0
+      ],
+      "pbElapsedPaceSecPerKm": {
+        "400m": 378.88766825059207,
+        "1K": 398.2827989055895
+      },
+      "pbQuality": {
+        "repeatedShare": 0,
+        "movingShare": 0.8367640019147917,
+        "maxSegmentKph": 10.80000000000041,
+        "hasTeleportGap": false
+      },
+      "activityType": "running",
+      "geo": {
+        "status": "nominatim",
+        "label": {
+          "countryCode": "US",
+          "country": "United States",
+          "stateCode": "NY",
+          "state": "New York",
+          "county": "Kings County",
+          "city": "Brooklyn"
+        },
+        "split": [
+          {
+            "countryCode": "US",
+            "country": "United States",
+            "stateCode": "NY",
+            "state": "New York",
+            "city": "Brooklyn",
+            "minutes": 29
+          }
+        ]
+      }
+    }
   }
 };
