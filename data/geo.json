@@ -1969,6 +1969,28 @@
    }
   ]
  },
+ "afternoon-run-21309315736": {
+  "status": "nominatim",
+  "samples": 65,
+  "label": {
+   "countryCode": "IL",
+   "country": "Israel",
+   "stateCode": "TA",
+   "state": "Tel-Aviv District",
+   "county": null,
+   "city": "Tel Aviv"
+  },
+  "split": [
+   {
+    "countryCode": "IL",
+    "country": "Israel",
+    "stateCode": "TA",
+    "state": "Tel-Aviv District",
+    "city": "Tel Aviv",
+    "minutes": 64
+   }
+  ]
+ },
  "compare-14882498874": {
   "status": "nominatim",
   "samples": 25,
