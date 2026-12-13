@@ -99484,5 +99484,198 @@ export const gpxSummaries: Record<string, GpxSummary> = {
         ]
       }
     }
+  },
+  "afternoon-run-21333303433": {
+    "id": "afternoon-run-21333303433",
+    "name": "Afternoon Run",
+    "stats": {
+      "name": "Afternoon Run",
+      "distanceKm": 2.931,
+      "movingSec": 1294,
+      "elapsedSec": 3159,
+      "paceSecPerKm": 441,
+      "elevationM": 73,
+      "avgHr": 126,
+      "startTime": "2026-12-13T14:23:14.000Z",
+      "endTime": "2026-12-13T15:15:53.000Z",
+      "startLat": 32.924306,
+      "startLon": 35.067626,
+      "meanLat": 32.922278,
+      "meanLon": 35.070538,
+      "bbox": {
+        "minLat": 32.918814,
+        "maxLat": 32.92638,
+        "minLon": 35.067626,
+        "maxLon": 35.074062
+      },
+      "paceSamples": [
+        575.584857957453,
+        428.87619922002773,
+        361.07829558043136,
+        653.1920446922965,
+        469.8551648636536,
+        444.02812692098644,
+        422.5293639072772,
+        432.526308027828,
+        370.6075401900847,
+        501.7404537115699,
+        352.0131493629333,
+        389.53790809923254,
+        400.7578502162308,
+        455.6741259304732,
+        554.6840088989244,
+        484.85272702083955,
+        613.9854534145256,
+        569.0087253260756,
+        484.18857794272725,
+        374.7613020372723,
+        442.83432194383175
+      ],
+      "paceSampleDetails": [
+        {
+          "paceSecPerKm": 575.584857957453,
+          "lowSpeedSec": 22,
+          "skippedBeforeSec": 2
+        },
+        {
+          "paceSecPerKm": 428.87619922002773,
+          "lowSpeedSec": 10,
+          "skippedBeforeSec": 2
+        },
+        {
+          "paceSecPerKm": 361.07829558043136,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 653.1920446922965,
+          "lowSpeedSec": 27,
+          "skippedBeforeSec": 61
+        },
+        {
+          "paceSecPerKm": 469.8551648636536,
+          "lowSpeedSec": 13,
+          "skippedBeforeSec": 17
+        },
+        {
+          "paceSecPerKm": 444.02812692098644,
+          "lowSpeedSec": 10,
+          "skippedBeforeSec": 1
+        },
+        {
+          "paceSecPerKm": 422.5293639072772,
+          "lowSpeedSec": 10,
+          "skippedBeforeSec": 1
+        },
+        {
+          "paceSecPerKm": 432.526308027828,
+          "lowSpeedSec": 12,
+          "skippedBeforeSec": 28
+        },
+        {
+          "paceSecPerKm": 370.6075401900847,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 501.7404537115699,
+          "lowSpeedSec": 21,
+          "skippedBeforeSec": 2
+        },
+        {
+          "paceSecPerKm": 352.0131493629333,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 389.53790809923254,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 400.7578502162308,
+          "lowSpeedSec": 6,
+          "skippedBeforeSec": 30
+        },
+        {
+          "paceSecPerKm": 455.6741259304732,
+          "lowSpeedSec": 12,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 554.6840088989244,
+          "lowSpeedSec": 11,
+          "skippedBeforeSec": 1
+        },
+        {
+          "paceSecPerKm": 484.85272702083955,
+          "lowSpeedSec": 17,
+          "skippedBeforeSec": 29
+        },
+        {
+          "paceSecPerKm": 613.9854534145256,
+          "lowSpeedSec": 29,
+          "skippedBeforeSec": 1
+        },
+        {
+          "paceSecPerKm": 569.0087253260756,
+          "lowSpeedSec": 28,
+          "skippedBeforeSec": 34
+        },
+        {
+          "paceSecPerKm": 484.18857794272725,
+          "lowSpeedSec": 9,
+          "skippedBeforeSec": 46
+        },
+        {
+          "paceSecPerKm": 374.7613020372723,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 442.83432194383175,
+          "lowSpeedSec": 8,
+          "skippedBeforeSec": 25
+        }
+      ],
+      "hrZoneSec": [
+        1150,
+        144,
+        0,
+        0
+      ],
+      "pbElapsedPaceSecPerKm": {
+        "400m": 367.2294902667207,
+        "1K": 439.556445740286
+      },
+      "pbQuality": {
+        "repeatedShare": 0.152,
+        "movingShare": 0.40962329851218743,
+        "maxSegmentKph": 13.199999999999878,
+        "hasTeleportGap": false
+      },
+      "activityType": "running",
+      "geo": {
+        "status": "nominatim",
+        "label": {
+          "countryCode": "IL",
+          "country": "Israel",
+          "stateCode": "Z",
+          "state": "North District",
+          "county": null,
+          "city": "Acre"
+        },
+        "split": [
+          {
+            "countryCode": "IL",
+            "country": "Israel",
+            "stateCode": "Z",
+            "state": "North District",
+            "city": "Acre",
+            "minutes": 21
+          }
+        ]
+      }
+    }
   }
 };

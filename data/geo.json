@@ -1991,6 +1991,28 @@
    }
   ]
  },
+ "afternoon-run-21333303433": {
+  "status": "nominatim",
+  "samples": 22,
+  "label": {
+   "countryCode": "IL",
+   "country": "Israel",
+   "stateCode": "Z",
+   "state": "North District",
+   "county": null,
+   "city": "Acre"
+  },
+  "split": [
+   {
+    "countryCode": "IL",
+    "country": "Israel",
+    "stateCode": "Z",
+    "state": "North District",
+    "city": "Acre",
+    "minutes": 21
+   }
+  ]
+ },
  "compare-14882498874": {
   "status": "nominatim",
   "samples": 25,
