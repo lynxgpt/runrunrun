@@ -4661,6 +4661,28 @@
    }
   ]
  },
+ "night-run-21346010048": {
+  "status": "nominatim",
+  "samples": 32,
+  "label": {
+   "countryCode": "CY",
+   "country": "Cyprus",
+   "stateCode": null,
+   "state": "Cyprus",
+   "county": "Δήμος Λάρνακας",
+   "city": "Larnaca"
+  },
+  "split": [
+   {
+    "countryCode": "CY",
+    "country": "Cyprus",
+    "stateCode": null,
+    "state": "Cyprus",
+    "city": "Larnaca",
+    "minutes": 31
+   }
+  ]
+ },
  "recovery-15041689539": {
   "status": "nominatim",
   "samples": 52,

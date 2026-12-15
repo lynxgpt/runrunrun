@@ -99677,5 +99677,259 @@ export const gpxSummaries: Record<string, GpxSummary> = {
         ]
       }
     }
+  },
+  "night-run-21346010048": {
+    "id": "night-run-21346010048",
+    "name": "Night Run",
+    "stats": {
+      "name": "Night Run",
+      "distanceKm": 5.039,
+      "movingSec": 1885,
+      "elapsedSec": 2056,
+      "paceSecPerKm": 374,
+      "elevationM": 52,
+      "avgHr": 134,
+      "startTime": "2026-12-14T19:01:53.000Z",
+      "endTime": "2026-12-14T19:36:09.000Z",
+      "startLat": 34.913421,
+      "startLon": 33.638112,
+      "meanLat": 34.906723,
+      "meanLon": 33.63813,
+      "bbox": {
+        "minLat": 34.897702,
+        "maxLat": 34.917538,
+        "minLon": 33.637385,
+        "maxLon": 33.639705
+      },
+      "paceSamples": [
+        358.6384293632231,
+        372.97371294367946,
+        365.21900112063173,
+        358.5291207124985,
+        361.23643463129685,
+        371.99792574765405,
+        380.2632561443999,
+        374.75866643690404,
+        389.7386159915806,
+        397.5749178908539,
+        398.1043787705128,
+        389.9731883946211,
+        395.0593143421542,
+        436.26177214969954,
+        622.4344026084852,
+        361.9526742716696,
+        341.6744413989893,
+        337.9372587173807,
+        347.41811553904523,
+        359.9979198701641,
+        344.546165690994,
+        345.8498212241005,
+        394.09186538284166,
+        373.88243680491587,
+        371.71630269936946,
+        346.60252615248555,
+        361.4188111575534,
+        335.32371407485005,
+        405.9711579150184,
+        405.06092098897176,
+        415.4928486554106
+      ],
+      "paceSampleDetails": [
+        {
+          "paceSecPerKm": 358.6384293632231,
+          "lowSpeedSec": 1,
+          "skippedBeforeSec": 2
+        },
+        {
+          "paceSecPerKm": 372.97371294367946,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 365.21900112063173,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 358.5291207124985,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 361.23643463129685,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 1
+        },
+        {
+          "paceSecPerKm": 371.99792574765405,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 380.2632561443999,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 374.75866643690404,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 389.7386159915806,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 397.5749178908539,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 398.1043787705128,
+          "lowSpeedSec": 5,
+          "skippedBeforeSec": 43
+        },
+        {
+          "paceSecPerKm": 389.9731883946211,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 395.0593143421542,
+          "lowSpeedSec": 3,
+          "skippedBeforeSec": 23
+        },
+        {
+          "paceSecPerKm": 436.26177214969954,
+          "lowSpeedSec": 3,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 622.4344026084852,
+          "lowSpeedSec": 30,
+          "skippedBeforeSec": 81
+        },
+        {
+          "paceSecPerKm": 361.9526742716696,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 341.6744413989893,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 337.9372587173807,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 347.41811553904523,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 359.9979198701641,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 344.546165690994,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 345.8498212241005,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 394.09186538284166,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 373.88243680491587,
+          "lowSpeedSec": 2,
+          "skippedBeforeSec": 1
+        },
+        {
+          "paceSecPerKm": 371.71630269936946,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 346.60252615248555,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 361.4188111575534,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 335.32371407485005,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 405.9711579150184,
+          "lowSpeedSec": 1,
+          "skippedBeforeSec": 20
+        },
+        {
+          "paceSecPerKm": 405.06092098897176,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 415.4928486554106,
+          "lowSpeedSec": 2,
+          "skippedBeforeSec": 0
+        }
+      ],
+      "hrZoneSec": [
+        1457,
+        428,
+        0,
+        0
+      ],
+      "pbElapsedPaceSecPerKm": {
+        "400m": 337.8728764264781,
+        "1K": 344.5611044203065,
+        "5K": 407.43714307002347
+      },
+      "pbQuality": {
+        "repeatedShare": 0,
+        "movingShare": 0.916828793774319,
+        "maxSegmentKph": 12.600000000000012,
+        "hasTeleportGap": false
+      },
+      "activityType": "running",
+      "geo": {
+        "status": "nominatim",
+        "label": {
+          "countryCode": "CY",
+          "country": "Cyprus",
+          "stateCode": null,
+          "state": "Cyprus",
+          "county": "Δήμος Λάρνακας",
+          "city": "Larnaca"
+        },
+        "split": [
+          {
+            "countryCode": "CY",
+            "country": "Cyprus",
+            "stateCode": null,
+            "state": "Cyprus",
+            "city": "Larnaca",
+            "minutes": 31
+          }
+        ]
+      }
+    }
   }
 };
