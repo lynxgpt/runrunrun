@@ -4351,6 +4351,28 @@
    }
   ]
  },
+ "morning-run-21439828397": {
+  "status": "nominatim",
+  "samples": 48,
+  "label": {
+   "countryCode": "GR",
+   "country": "Greece",
+   "stateCode": null,
+   "state": "Attica",
+   "county": "Regional Unit of Central Athens",
+   "city": "Athens"
+  },
+  "split": [
+   {
+    "countryCode": "GR",
+    "country": "Greece",
+    "stateCode": null,
+    "state": "Attica",
+    "city": "Athens",
+    "minutes": 47
+   }
+  ]
+ },
  "mp-16143290429": {
   "status": "nominatim",
   "samples": 53,
