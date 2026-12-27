@@ -10,7 +10,9 @@ import { SiteFooter } from "@/components/sections/site-footer";
 
 export default function Home() {
   return (
-    <div className="container min-h-screen mx-auto p-8">
+    // Fluid at every width; sections lay themselves out by the room they get
+    // (container queries), not by device breakpoints.
+    <div className="mx-auto min-h-screen w-full max-w-7xl px-[clamp(1rem,5vw,2rem)] py-8 min-[100rem]:max-w-[96rem]">
       <ThemeToggle />
       <Header />
       <StreakHero />

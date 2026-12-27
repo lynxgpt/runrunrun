@@ -1,3 +1,4 @@
+import { TrackChartFrame } from "@/components/charts/track-chart-frame";
 import type { GpxTrack } from "@/lib/gpx-processed";
 
 interface GpxPaceProps {
@@ -64,28 +65,10 @@ export function GpxPace({ track, width = 360, height = 80, showXAxis = false }: 
   };
 
   return (
-    <svg
-      viewBox={`0 0 ${width} ${height}`}
-      className="w-full h-full"
-      preserveAspectRatio="none"
-    >
+    // Peak = fastest pace.
+    <TrackChartFrame width={width} height={height} peak={fmtPace(minP)} axisKm={showXAxis ? maxKm : undefined}>
       <path d={area} fill="var(--chart-area)" />
       <path d={line} stroke="#7dd3fc" strokeWidth={1} fill="none" />
-      {/* fastest pace label (top of chart) */}
-      <text x={2} y={toY(minP) - 3} className="fill-neutral-500 font-tamzen-sm" fontSize={8}>
-        {fmtPace(minP)}
-      </text>
-      {showXAxis && (
-        <>
-          <text x={0} y={plotH + 12} className="fill-neutral-500 font-tamzen-sm" fontSize={9}>0km</text>
-          <text x={plotW / 2} y={plotH + 12} textAnchor="middle" className="fill-neutral-500 font-tamzen-sm" fontSize={9}>
-            {Math.round(maxKm / 2)}km
-          </text>
-          <text x={plotW} y={plotH + 12} textAnchor="end" className="fill-neutral-500 font-tamzen-sm" fontSize={9}>
-            {maxKm.toFixed(1)}km
-          </text>
-        </>
-      )}
-    </svg>
+    </TrackChartFrame>
   );
 }

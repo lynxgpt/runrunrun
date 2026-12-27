@@ -98,7 +98,7 @@ export function NotableRunsView({ notableRuns, streakStartDate }: NotableRunsVie
   const rows = applyFilter(allRows, filter);
 
   return (
-    <section className="mb-16" aria-labelledby="notable-runs-heading">
+    <section className="@container mb-16" aria-labelledby="notable-runs-heading">
       <h2
         id="notable-runs-heading"
         className="text-center font-sans text-xl font-medium uppercase tracking-wide text-neutral-100"
@@ -130,7 +130,8 @@ export function NotableRunsView({ notableRuns, streakStartDate }: NotableRunsVie
                 "px-3 py-1 text-sm font-mono-tamzen transition-colors cursor-pointer",
                 "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-500",
                 active
-                  ? "bg-white text-neutral-900"
+                  // Fixed ink: neutral-900 turns light grey in the light theme.
+                  ? "bg-white text-[#171717]"
                   : "bg-neutral-800 text-neutral-300 hover:bg-neutral-700",
               )}
             >
@@ -230,14 +231,14 @@ function Panel({ rows, category, streakStartDate }: PanelProps) {
       id={`tabpanel-${category}`}
       role="tabpanel"
       aria-labelledby={`tab-${category}`}
-      className="grid gap-8 md:grid-cols-2 lg:grid-cols-4"
+      className="grid gap-8 @min-[36rem]:grid-cols-[minmax(18rem,1fr)_minmax(0,1fr)] @min-[72rem]:grid-cols-[minmax(18rem,1fr)_repeat(3,minmax(0,1fr))]"
     >
-      <div className="lg:col-span-1 relative">
+      <div className="relative">
         {/* Gradient fade hint that list continues below */}
-        <div className="pointer-events-none absolute bottom-0 left-0 right-0 h-10 bg-gradient-to-t from-neutral-950 to-transparent z-10 md:hidden" />
+        <div className="pointer-events-none absolute bottom-0 left-0 right-0 h-10 bg-gradient-to-t from-background to-transparent z-10 @min-[72rem]:hidden" />
       <div
         onScroll={onScroll}
-        className="max-h-[40vh] md:max-h-[400px] overflow-y-auto overscroll-y-contain pr-1 scroll-thin"
+        className="max-h-[max(40svh,14rem)] @min-[36rem]:max-h-[min(400px,max(80svh,14rem))] overflow-y-auto overscroll-y-contain pr-1 scroll-thin"
       >
         <DataTable
           rows={rows}
@@ -256,7 +257,7 @@ function Panel({ rows, category, streakStartDate }: PanelProps) {
               cell: (r: NotableRun) => {
                 const isHalfMarathon = category === "longest" && r.gpxId === HALF_MARATHON_GPX_ID;
                 return (
-                  <span className={cn(isHalfMarathon && "text-[#c9bd93]")}>
+                  <span className={cn("whitespace-nowrap", isHalfMarathon && "text-[#c9bd93]")}>
                     {r.date}
                     {isHalfMarathon ? (
                       <span className="ml-2 text-[10px] tracking-wide text-[#d0c69d]">HM</span>
@@ -272,7 +273,7 @@ function Panel({ rows, category, streakStartDate }: PanelProps) {
               cell: (r: NotableRun) => {
                 const isHalfMarathon = category === "longest" && r.gpxId === HALF_MARATHON_GPX_ID;
                 return (
-                  <span className={cn(isHalfMarathon && "text-[#c9bd93]")}>
+                  <span className={cn("whitespace-nowrap", isHalfMarathon && "text-[#c9bd93]")}>
                     {formatKm(r.distanceKm, 2)}
                   </span>
                 );
@@ -297,7 +298,8 @@ function Panel({ rows, category, streakStartDate }: PanelProps) {
 function MapPanel({ run, streakStartDate }: { run: NotableRun; streakStartDate: string }) {
   const track = useGpxTrack(run.gpxId);
   return (
-    <div className="flex flex-col font-mono-tamzen text-xs text-neutral-400">
+    // Square, but never taller than a short (landscape) screen.
+    <div className="flex w-full max-w-[max(80svh,18rem)] flex-col font-mono-tamzen text-xs text-neutral-400">
       <div className="flex justify-between mb-2">
         <span>DAY {daysSinceStart(run.date, streakStartDate)}</span>
         <span>{run.date.toUpperCase()}</span>
@@ -352,7 +354,7 @@ function ChartsPanel({ run }: { run: NotableRun }) {
 
   return (
     // aspect-square makes total height = column width = same as map square
-    <div className="aspect-square flex flex-col bg-neutral-950 border border-neutral-900">
+    <div className="aspect-square w-full max-w-[max(80svh,18rem)] flex flex-col bg-neutral-950 border border-neutral-900">
       {!track ? (
         <div className="flex-1 flex items-center justify-center text-[10px] font-mono-tamzen text-neutral-600">
           loading…

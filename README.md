@@ -30,6 +30,7 @@ npm run build
 npm run lint
 npm run typecheck
 npm run check
+npm run check:layout   # after a build: every screen size from 320 to 2560 px
 node scripts/geocode.mjs
 node scripts/process-gpx.mjs
 node scripts/geo-diff.mjs

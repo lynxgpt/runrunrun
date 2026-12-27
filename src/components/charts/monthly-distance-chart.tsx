@@ -33,6 +33,8 @@ export function MonthlyDistanceChart({
   const yMax = ticks[ticks.length - 1] || 1;
   const slot = innerW / Math.max(data.length, 1);
   const barW = Math.max(5, slot * 0.62);
+  // Label every quarter until quarters get too close, then every half-year.
+  const labelEvery = slot * 3 >= 32 ? 3 : 6;
 
   return (
     <svg viewBox={`0 0 ${width} ${height}`} className="h-auto w-full overflow-visible">
@@ -66,7 +68,7 @@ export function MonthlyDistanceChart({
         const x = padL + index * slot + (slot - barW) / 2;
         const h = (month.km / yMax) * innerH;
         const y = padT + innerH - h;
-        const shouldLabel = index === 0 || month.monthIndex === 0 || month.monthIndex % 3 === 0;
+        const shouldLabel = index === 0 || month.monthIndex % labelEvery === 0;
         const active = filter.kind === "month" && filter.code === month.month;
 
         return (
@@ -122,10 +124,10 @@ export function MonthlyDistanceChart({
       })}
 
       <text
-        x={12}
+        x={6}
         y={padT + innerH / 2}
         textAnchor="middle"
-        transform={`rotate(-90, 12, ${padT + innerH / 2})`}
+        transform={`rotate(-90, 6, ${padT + innerH / 2})`}
         className="fill-neutral-500 font-sans"
         fontSize={10}
       >

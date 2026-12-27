@@ -1,3 +1,4 @@
+import { TrackChartFrame } from "@/components/charts/track-chart-frame";
 import type { GpxTrack } from "@/lib/gpx-processed";
 
 interface GpxHeartRateProps {
@@ -33,33 +34,9 @@ export function GpxHeartRate({ track, width = 360, height = 80, showXAxis = true
   const area = `${line} L${plotW},${plotH} L0,${plotH} Z`;
 
   return (
-    <svg
-      viewBox={`0 0 ${width} ${height}`}
-      className="w-full h-full"
-      preserveAspectRatio="none"
-    >
+    <TrackChartFrame width={width} height={height} peak={`${maxHr}bpm`} axisKm={showXAxis ? maxKm : undefined}>
       <path d={area} fill="var(--chart-area)" />
       <path d={line} stroke="#f87171" strokeWidth={1} fill="none" />
-      {/* max HR label */}
-      <text
-        x={2}
-        y={plotH - ((maxHr - minHr) / hrRange) * (plotH * 0.85) - 3}
-        className="fill-neutral-500 font-tamzen-sm"
-        fontSize={8}
-      >
-        {maxHr}bpm
-      </text>
-      {showXAxis && (
-        <>
-          <text x={0} y={plotH + 12} className="fill-neutral-500 font-tamzen-sm" fontSize={9}>0km</text>
-          <text x={plotW / 2} y={plotH + 12} textAnchor="middle" className="fill-neutral-500 font-tamzen-sm" fontSize={9}>
-            {Math.round(maxKm / 2)}km
-          </text>
-          <text x={plotW} y={plotH + 12} textAnchor="end" className="fill-neutral-500 font-tamzen-sm" fontSize={9}>
-            {maxKm.toFixed(1)}km
-          </text>
-        </>
-      )}
-    </svg>
+    </TrackChartFrame>
   );
 }

@@ -1,3 +1,4 @@
+import { TrackChartFrame } from "@/components/charts/track-chart-frame";
 import type { GpxTrack } from "@/lib/gpx-processed";
 
 interface GpxElevationProps {
@@ -28,21 +29,9 @@ export function GpxElevation({ track, width = 360, height = 80 }: GpxElevationPr
     .join(" ");
   const area = `${line} L${plotW},${plotH} L0,${plotH} Z`;
   return (
-    <svg
-      viewBox={`0 0 ${width} ${height}`}
-      className="w-full h-full"
-      preserveAspectRatio="none"
-    >
+    <TrackChartFrame width={width} height={height} peak={`${Math.round(maxEle)}m`}>
       <path d={area} fill="var(--chart-area)" />
       <path d={line} stroke="var(--chart-line)" strokeWidth={1} fill="none" />
-      <text
-        x={2}
-        y={plotH - ((maxEle - minEle) / eleRange) * (plotH * 0.85) - 3}
-        className="fill-neutral-500 font-tamzen-sm"
-        fontSize={8}
-      >
-        {Math.round(maxEle)}m
-      </text>
-    </svg>
+    </TrackChartFrame>
   );
 }

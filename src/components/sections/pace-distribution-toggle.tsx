@@ -4,7 +4,7 @@ import { useState } from "react";
 
 import { DensityChart } from "@/components/charts/density-chart";
 import { formatPace } from "@/lib/format";
-import type { PaceDistributionResult } from "@/lib/pace-distribution";
+import { paceAxisPosition, type PaceDistributionResult } from "@/lib/pace-distribution";
 
 interface PaceDistributionToggleProps {
   original: PaceDistributionResult;
@@ -47,10 +47,17 @@ export function PaceDistributionToggle({
       <DensityChart
         bins={active.bins}
         axisLabels={active.axisLabels}
-        meanBin={active.meanBin ?? undefined}
-        medianBin={active.medianBin ?? undefined}
-        meanLabel={`mean: ${formatPace(active.meanSec)}`}
-        medianLabel={`median: ${formatPace(active.medianSec)}`}
+        axisUnit="min/km"
+        mean={
+          active.meanSec
+            ? { at: paceAxisPosition(active.meanSec), label: `mean: ${formatPace(active.meanSec)}` }
+            : undefined
+        }
+        median={
+          active.medianSec
+            ? { at: paceAxisPosition(active.medianSec), label: `median: ${formatPace(active.medianSec)}` }
+            : undefined
+        }
       />
     </div>
   );

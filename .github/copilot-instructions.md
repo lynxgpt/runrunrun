@@ -107,6 +107,11 @@ not add a second place for text to live.
 
 - **TypeScript strict, no `any`.** Named exports, PascalCase components, camelCase utils,
   2-space indent.
+- **Layout adapts to the space a section gets, not to device breakpoints.** Use container queries
+  (`@container` on the section, `@min-[..rem]:` on its grid), never `sm:`/`md:`/`lg:` — device
+  breakpoints are how iPad mini portrait (744 px) got the phone layout with charts over titles.
+  `npm run check:layout` (needs a build and Chrome) checks every width from 320 to 2560 px for
+  overlap, clipping, sideways scroll and tiny text; CI runs it.
 - **Tailwind utility classes only — no inline styles.** Mobile-first. Tailwind v4 with oklch
   tokens; shadcn/ui primitives live in `src/components/ui/` and `cn()` in `src/lib/utils.ts`.
 - Static export only: `output: "export"`, `images.unoptimized`. No server components doing I/O, no

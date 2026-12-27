@@ -3,8 +3,13 @@
 import type { StreakYearHeatmap } from "@/types/activity";
 import { formatNumber } from "@/lib/format";
 import { toggleDay, useGeoFilter } from "@/lib/geo-filter";
+import { cn } from "@/lib/utils";
 
 const DOW_LABELS = ["M", "T", "W", "T", "F", "S", "S"];
+// 53 week columns, drawn as two halves: side by side where the year fits,
+// stacked on phones so days stay big enough to read and tap.
+const WEEKS = 53;
+const FIRST_HALF_WEEKS = 27;
 const MONTH_NAMES = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
 // Build month-label positions from the actual cells so labels land at the
@@ -44,16 +49,8 @@ export function HeatmapYear({ data }: { data: StreakYearHeatmap }) {
   const gap = 2;
   const labelW = 20;
   const rows = 7;
-  // For in-progress years, size the grid to the last actual week so we
-  // don't render a wall of empty future squares.
-  const weeks = (() => {
-    if (!data.inProgress || !data.cells.length) return 53;
-    const lastI = data.cells.length - 1;
-    const lastD = new Date(data.cells[lastI].date + "T00:00:00Z");
-    const lastDow = (lastD.getUTCDay() + 6) % 7;
-    return Math.floor((lastI + (7 - lastDow)) / 7) + 1;
-  })();
-  const width = labelW + weeks * (cellSize + gap);
+  const splitX = labelW + FIRST_HALF_WEEKS * (cellSize + gap);
+  const width = labelW + WEEKS * (cellSize + gap);
   const height = rows * (cellSize + gap) + 20;
 
   // Max km for intensity scaling — cap at 95th pct to avoid any outlier washing colors
@@ -64,7 +61,7 @@ export function HeatmapYear({ data }: { data: StreakYearHeatmap }) {
   const cells = data.cells.map((c, i) => {
     const d = new Date(c.date + "T00:00:00Z");
     const dow = (d.getUTCDay() + 6) % 7; // 0=Mon..6=Sun
-    const week = Math.floor((i + (7 - dow)) / 7) % weeks;
+    const week = Math.floor((i + (7 - dow)) / 7) % WEEKS;
     return { ...c, dow, week };
   });
 
@@ -82,9 +79,16 @@ export function HeatmapYear({ data }: { data: StreakYearHeatmap }) {
     jumpToNotableRuns();
   };
 
+  const months = monthPositions(data.cells, cellSize, gap, labelW);
+  const labelClass = "fill-neutral-500 font-tamzen-sm @max-[51rem]:text-[11px]";
+  const halves = [
+    { x: 0, width: splitX, cells: cells.filter((c) => c.week < FIRST_HALF_WEEKS), first: true },
+    { x: splitX, width: width - splitX, cells: cells.filter((c) => c.week >= FIRST_HALF_WEEKS), first: false },
+  ].filter((h) => h.first || h.cells.length);
+
   return (
-    <div className="w-full overflow-x-auto">
-      <div className="flex items-baseline justify-between gap-4 mb-2 font-mono-tamzen text-sm">
+    <div className="@container w-full">
+      <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-0.5 mb-2 font-mono-tamzen text-sm">
         <div>
           <span className="text-neutral-100 font-bold">Streak Year {data.yearNumber}</span>
           <span className="ml-2 text-neutral-500">({data.label})</span>
@@ -95,67 +99,80 @@ export function HeatmapYear({ data }: { data: StreakYearHeatmap }) {
           <span className="ml-2 text-neutral-500">(avg {data.avgPerDay.toFixed(1)}/day)</span>
         </div>
       </div>
-      <svg width={width} height={height} role="img" aria-label={`Streak Year ${data.yearNumber} heatmap`}>
-        {DOW_LABELS.map((lb, i) => (
-          <text
-            key={i}
-            x={0}
-            y={i * (cellSize + gap) + cellSize - 2}
-            className="fill-neutral-500 font-tamzen-sm"
-            fontSize={9}
+      {/* Column ratio = the halves' drawn widths (425 and 390), so every day is
+          the same size in both. */}
+      <div className="grid max-w-[815px] gap-y-3 @min-[36rem]:grid-cols-[minmax(0,425fr)_minmax(0,390fr)]">
+        {halves.map((half) => (
+          <svg
+            key={half.x}
+            viewBox={`${half.x} 0 ${half.width} ${height}`}
+            role="img"
+            aria-label={`Streak Year ${data.yearNumber} heatmap, ${half.first ? "first" : "second"} half`}
+            className={cn(
+              "h-auto w-full overflow-visible",
+              // Stacked: same scale as the first half (390/425), indented past
+              // the weekday letters (20/425).
+              !half.first && "ml-[4.7059%] w-[91.7647%] @min-[36rem]:ml-0 @min-[36rem]:w-full",
+            )}
           >
-            {lb}
-          </text>
-        ))}
-        {cells.map((c, i) => {
-          const active = filter.kind === "day" && filter.code === c.date;
-          const clickable = c.km > 0;
-          return (
-            <g
-              key={i}
-              role={clickable ? "button" : undefined}
-              tabIndex={clickable ? 0 : undefined}
-              aria-label={clickable ? `Filter to ${formatDayLabel(c.date)}, ${c.km.toFixed(2)} kilometers` : undefined}
-              aria-pressed={clickable ? active : undefined}
-              className={clickable ? "cursor-pointer outline-none" : undefined}
-              onClick={clickable ? () => onPickDay(c.date) : undefined}
-              onKeyDown={
-                clickable
-                  ? (event) => {
-                      if (event.key === "Enter" || event.key === " ") {
-                        event.preventDefault();
-                        onPickDay(c.date);
-                      }
-                    }
-                  : undefined
-              }
-            >
-              <rect
-                x={labelW + c.week * (cellSize + gap)}
-                y={c.dow * (cellSize + gap)}
-                width={cellSize}
-                height={cellSize}
-                fill={cellFill(c.km, max)}
-                stroke={active ? "#d0c69d" : "transparent"}
-                strokeWidth={active ? 1.2 : 0}
+            {DOW_LABELS.map((lb, i) => (
+              <text
+                key={i}
+                x={half.first ? 0 : half.x - labelW}
+                y={i * (cellSize + gap) + cellSize - 2}
+                className={cn(labelClass, !half.first && "@min-[36rem]:hidden")}
+                fontSize={9}
               >
-                <title>{`${c.date} — ${c.km.toFixed(2)} km`}</title>
-              </rect>
-            </g>
-          );
-        })}
-        {monthPositions(data.cells, cellSize, gap, labelW).map(({ label, x }, i) => (
-          <text
-            key={label + i}
-            x={x}
-            y={rows * (cellSize + gap) + 12}
-            className="fill-neutral-500 font-tamzen-sm"
-            fontSize={9}
-          >
-            {label}
-          </text>
+                {lb}
+              </text>
+            ))}
+            {half.cells.map((c) => {
+              const active = filter.kind === "day" && filter.code === c.date;
+              const clickable = c.km > 0;
+              return (
+                <g
+                  key={c.date}
+                  role={clickable ? "button" : undefined}
+                  tabIndex={clickable ? 0 : undefined}
+                  aria-label={clickable ? `Filter to ${formatDayLabel(c.date)}, ${c.km.toFixed(2)} kilometers` : undefined}
+                  aria-pressed={clickable ? active : undefined}
+                  className={clickable ? "cursor-pointer outline-none" : undefined}
+                  onClick={clickable ? () => onPickDay(c.date) : undefined}
+                  onKeyDown={
+                    clickable
+                      ? (event) => {
+                          if (event.key === "Enter" || event.key === " ") {
+                            event.preventDefault();
+                            onPickDay(c.date);
+                          }
+                        }
+                      : undefined
+                  }
+                >
+                  <rect
+                    x={labelW + c.week * (cellSize + gap)}
+                    y={c.dow * (cellSize + gap)}
+                    width={cellSize}
+                    height={cellSize}
+                    fill={cellFill(c.km, max)}
+                    stroke={active ? "#d0c69d" : "transparent"}
+                    strokeWidth={active ? 1.2 : 0}
+                  >
+                    <title>{`${c.date} — ${c.km.toFixed(2)} km`}</title>
+                  </rect>
+                </g>
+              );
+            })}
+            {months
+              .filter((m) => (m.x < splitX) === half.first)
+              .map(({ label, x }) => (
+                <text key={x} x={x} y={rows * (cellSize + gap) + 12} className={labelClass} fontSize={9}>
+                  {label}
+                </text>
+              ))}
+          </svg>
         ))}
-      </svg>
+      </div>
     </div>
   );
 }

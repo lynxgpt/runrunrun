@@ -71,7 +71,7 @@ export function GeographyView({ rows: allRows, unknownNote }: GeographyViewProps
       header: "COUNTRY",
       cell: (r: UnifiedRow) => (
         <span
-          className="inline-flex items-center gap-2"
+          className="flex items-center gap-2"
           style={{ paddingLeft: r.level * 20 }}
         >
           {hasChildren(r) ? (

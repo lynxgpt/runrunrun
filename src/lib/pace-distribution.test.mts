@@ -2,10 +2,12 @@ import test from "node:test";
 import assert from "node:assert/strict";
 
 import {
+  PACE_AXIS_LABELS,
   buildMovingTimeline,
   buildPaceDistributionFromSamples,
   minutePacesFromMovingTimeline,
   minutePacesFromTrackPoints,
+  paceAxisPosition,
   paceBinIndexFor,
 } from "./pace-distribution.ts";
 
@@ -72,17 +74,29 @@ test("buildMovingTimeline drops long gaps from moving-time accumulation", () => 
 });
 
 test("buildPaceDistributionFromSamples uses true sample counts and even-sized median", () => {
-  const samples = [180, 240, 300, 480];
+  const samples = [180, 240, 300, 600];
 
   const distribution = buildPaceDistributionFromSamples(samples);
 
-  assert.equal(distribution.meanSec, 300);
+  assert.equal(distribution.meanSec, 330);
   assert.equal(distribution.medianSec, 270);
-  assert.equal(distribution.meanBin, paceBinIndexFor(300));
-  assert.equal(distribution.medianBin, paceBinIndexFor(270));
   assert.equal(distribution.bins.reduce((sum, count) => sum + count, 0), 4);
-  assert.equal(distribution.bins[paceBinIndexFor(180)], 1);
-  assert.equal(distribution.bins[paceBinIndexFor(240)], 1);
-  assert.equal(distribution.bins[paceBinIndexFor(300)], 1);
-  assert.equal(distribution.bins[paceBinIndexFor(480)], 1);
+  for (const s of samples) assert.equal(distribution.bins[paceBinIndexFor(s)], 1);
+});
+
+test("slow minutes up to 10:00/km count; walking and GPS jumps do not", () => {
+  const distribution = buildPaceDistributionFromSamples([30, 300, 360, 540, 600, 900, 1740]);
+
+  assert.equal(distribution.meanSec, 450);
+  assert.equal(distribution.medianSec, 450);
+  assert.equal(distribution.bins.reduce((sum, count) => sum + count, 0), 4);
+  assert.equal(distribution.bins[0], 0);
+});
+
+test("paceAxisPosition matches the axis labels", () => {
+  PACE_AXIS_LABELS.forEach((label, i) => {
+    const [min, sec] = label.split(":").map(Number);
+    const expected = i / (PACE_AXIS_LABELS.length - 1);
+    assert.ok(Math.abs(paceAxisPosition(min * 60 + sec) - expected) < 1e-9, label);
+  });
 });

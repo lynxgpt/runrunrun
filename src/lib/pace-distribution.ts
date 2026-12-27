@@ -2,15 +2,17 @@ const MAX_SAMPLE_GAP_SEC = 15;
 const MIN_MOVING_MPS = 0.4;
 
 export const PACE_MIN_SEC = 3 * 60;
-export const PACE_MAX_SEC = 8 * 60;
-export const PACE_BIN_COUNT = 60;
+export const PACE_MAX_SEC = 10 * 60;
+export const PACE_BIN_COUNT = 84; // 5-second bins
 export const PACE_AXIS_LABELS = [
-  "3:00/km",
-  "4:00/km",
-  "5:00/km",
-  "6:00/km",
-  "7:00/km",
-  "8:00/km",
+  "3:00",
+  "4:00",
+  "5:00",
+  "6:00",
+  "7:00",
+  "8:00",
+  "9:00",
+  "10:00",
 ];
 
 export interface GpxTrackPointInput {
@@ -27,8 +29,6 @@ export interface MovingTimelinePoint {
 export interface PaceDistributionResult {
   meanSec: number;
   medianSec: number;
-  meanBin: number | null;
-  medianBin: number | null;
   bins: number[];
   axisLabels: string[];
 }
@@ -99,6 +99,12 @@ export function paceBinIndexFor(secPerKm: number): number {
   );
 }
 
+// Where a pace falls along the chart's axis, 0 (fastest) to 1 (slowest).
+export function paceAxisPosition(secPerKm: number): number {
+  const ratio = (secPerKm - PACE_MIN_SEC) / (PACE_MAX_SEC - PACE_MIN_SEC);
+  return Math.min(1, Math.max(0, ratio));
+}
+
 export function buildMovingTimeline(
   points: GpxTrackPointInput[],
 ): MovingTimelinePoint[] {
@@ -156,6 +162,8 @@ export function minutePacesFromTrackPoints(
 export function buildPaceDistributionFromSamples(
   samplesSecPerKm: number[],
 ): PaceDistributionResult {
+  // Mean and median describe the curve that is drawn. Past the axis there are
+  // only walking breaks, hikes and GPS jumps.
   const valid = samplesSecPerKm.filter(
     (s) => s >= PACE_MIN_SEC && s <= PACE_MAX_SEC,
   );
@@ -172,8 +180,6 @@ export function buildPaceDistributionFromSamples(
   return {
     meanSec,
     medianSec,
-    meanBin: samplesSecPerKm.length ? paceBinIndexFor(meanSec) : null,
-    medianBin: samplesSecPerKm.length ? paceBinIndexFor(medianSec) : null,
     bins,
     axisLabels: PACE_AXIS_LABELS,
   };

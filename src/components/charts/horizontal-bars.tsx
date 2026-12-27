@@ -6,7 +6,7 @@ interface HorizontalBarsProps {
 }
 
 export function HorizontalBars({ data, unit, width = 360, height = 200 }: HorizontalBarsProps) {
-  const padL = 110;
+  const padL = 142; // fits "Threshold 160-166bpm" at 11px monospace
   const padR = 40;
   const padT = 10;
   const padB = 10;
