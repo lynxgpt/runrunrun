@@ -1,13 +1,15 @@
 import type { Metadata } from "next";
-import { Jost } from "next/font/google";
+import localFont from "next/font/local";
 import { PageVisitTracker } from "@/components/analytics/page-visit-tracker";
 import "flag-icons/css/flag-icons.min.css";
 import "./globals.css";
 
-const jost = Jost({
+// Self-hosted (OFL) rather than next/font/google: that fetches the font at
+// build time, and when Google changes its reply every build and deploy fails.
+const jost = localFont({
+  src: "./fonts/jost.woff2",
   variable: "--font-jost",
-  subsets: ["latin"],
-  weight: ["400", "500", "700"],
+  weight: "400 700",
   display: "swap",
 });
 
