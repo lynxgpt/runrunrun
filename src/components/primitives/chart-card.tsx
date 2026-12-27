@@ -18,7 +18,7 @@ export function ChartCard({
   children,
 }: ChartCardProps) {
   return (
-    <div className={cn("flex flex-col items-center text-center", className)}>
+    <div className={cn("@container flex flex-col items-center text-center", className)}>
       <h3 className="font-sans text-lg font-bold uppercase tracking-wide text-neutral-100">
         {title}
       </h3>
@@ -33,8 +33,14 @@ export function ChartCard({
       </p>
       <div
         className={cn(
-          "mt-2 flex w-full justify-center",
-          fixedChartHeight ? "h-[220px] items-start" : "items-center",
+          // Chart text shrinks with the chart; keep it readable in narrow cards.
+          "mt-2 flex w-full justify-center @max-[22rem]:[&_svg_text]:text-[11px]",
+          // The box grows with the card and the chart is capped to the box, so
+          // a chart can never cover the title below it. 74cqi fits the tallest
+          // chart ratio (300x220) at full width.
+          fixedChartHeight
+            ? "h-[clamp(220px,74cqi,360px)] items-start [&_svg]:max-h-full"
+            : "items-center",
         )}
       >
         {children}

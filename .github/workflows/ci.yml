@@ -49,4 +49,11 @@ jobs:
         run: npm test
 
       - name: Build
+        env:
+          NEXT_PUBLIC_BASE_PATH: /runrunrun # as deployed
         run: npm run build
+
+      - name: Layout at every screen size
+        env:
+          NEXT_PUBLIC_BASE_PATH: /runrunrun
+        run: npm run check:layout

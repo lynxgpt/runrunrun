@@ -156,7 +156,7 @@ export function PolarClock({ data }: PolarClockProps) {
   ];
 
   return (
-    <figure className="w-full max-w-[360px]">
+    <figure className="h-full w-full max-w-[490px]">
       <svg viewBox={`0 0 ${width} ${height}`} className="h-auto w-full overflow-visible">
         <defs>
           <filter id="polarClockSoftBloom" x="-25%" y="-25%" width="150%" height="150%">

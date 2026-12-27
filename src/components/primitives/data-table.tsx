@@ -31,7 +31,7 @@ export function DataTable<Row>({
             <th
               key={String(c.key)}
               className={cn(
-                "pb-3 font-normal",
+                "px-1.5 pb-3 font-normal",
                 c.align === "right" && "text-right",
                 c.align === "center" && "text-center",
                 c.align !== "right" && c.align !== "center" && "text-left",
@@ -58,7 +58,7 @@ export function DataTable<Row>({
               <td
                 key={String(c.key)}
                 className={cn(
-                  "py-2 px-2",
+                  "py-2 px-1.5",
                   c.align === "right" && "text-right",
                   c.align === "center" && "text-center",
                 )}

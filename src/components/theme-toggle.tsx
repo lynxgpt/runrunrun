@@ -45,7 +45,9 @@ export function ThemeToggle() {
       aria-label={label}
       title={label}
       onClick={toggle}
-      className="fixed top-4 right-4 z-50 inline-flex items-center justify-center h-9 w-9 border border-neutral-700 bg-neutral-900 text-neutral-200 hover:bg-neutral-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-500 cursor-pointer transition-colors"
+      // Floats only where the page has a margin to float in; on narrower
+      // screens it stays at the top instead of covering content.
+      className="absolute min-[1320px]:fixed top-4 right-4 z-50 inline-flex items-center justify-center h-9 w-9 border border-neutral-700 bg-neutral-900 text-neutral-200 hover:bg-neutral-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-500 cursor-pointer transition-colors"
     >
       <Icon size={16} />
     </button>
