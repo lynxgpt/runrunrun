@@ -100825,5 +100825,343 @@ export const gpxSummaries: Record<string, GpxSummary> = {
         ]
       }
     }
+  },
+  "afternoon-run-21539115008": {
+    "id": "afternoon-run-21539115008",
+    "name": "Afternoon Run",
+    "stats": {
+      "name": "Afternoon Run",
+      "distanceKm": 7.775,
+      "movingSec": 2705,
+      "elapsedSec": 3341,
+      "paceSecPerKm": 348,
+      "elevationM": 62,
+      "avgHr": 141,
+      "startTime": "2026-12-31T20:35:25.000Z",
+      "endTime": "2026-12-31T21:31:06.000Z",
+      "startLat": 40.672871,
+      "startLon": -73.959408,
+      "meanLat": 40.691278,
+      "meanLon": -73.977038,
+      "bbox": {
+        "minLat": 40.672871,
+        "maxLat": 40.704449,
+        "minLon": -73.992158,
+        "maxLon": -73.959408
+      },
+      "paceSamples": [
+        338.1372769729304,
+        300.3580886266332,
+        367.70732614970524,
+        325.4728515282724,
+        330.4903509238871,
+        325.63334153204664,
+        378.4043279276666,
+        357.9434006455588,
+        347.4836300748375,
+        395.8987981171477,
+        359.74121024391826,
+        363.19810749858004,
+        437.29662026676044,
+        378.64556189764517,
+        377.01279967580285,
+        331.6057843435871,
+        372.92864568639413,
+        376.1120437337903,
+        379.3088729452699,
+        383.68054960218404,
+        336.6758455277009,
+        355.26325349188363,
+        327.43627293702707,
+        346.1125205526072,
+        390.8750170825353,
+        370.6191050467505,
+        371.88953899678444,
+        347.2524863281223,
+        407.32165677620367,
+        352.84073350386177,
+        365.452935405312,
+        336.686281925838,
+        336.92831905936674,
+        373.2976808357957,
+        319.8840473819687,
+        356.42328482198894,
+        430.1173436300762,
+        316.8131980060249,
+        364.9962041408814,
+        354.5940344425382,
+        520.3895105272929,
+        329.1362586845674,
+        341.1919389784893,
+        388.2944078336063,
+        360.80208540868153
+      ],
+      "paceSampleDetails": [
+        {
+          "paceSecPerKm": 338.1372769729304,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 2
+        },
+        {
+          "paceSecPerKm": 300.3580886266332,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 367.70732614970524,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 325.4728515282724,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 330.4903509238871,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 1
+        },
+        {
+          "paceSecPerKm": 325.63334153204664,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 378.4043279276666,
+          "lowSpeedSec": 9,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 357.9434006455588,
+          "lowSpeedSec": 9,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 347.4836300748375,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 395.8987981171477,
+          "lowSpeedSec": 2,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 359.74121024391826,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 363.19810749858004,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 437.29662026676044,
+          "lowSpeedSec": 12,
+          "skippedBeforeSec": 1
+        },
+        {
+          "paceSecPerKm": 378.64556189764517,
+          "lowSpeedSec": 3,
+          "skippedBeforeSec": 25
+        },
+        {
+          "paceSecPerKm": 377.01279967580285,
+          "lowSpeedSec": 4,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 331.6057843435871,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 1
+        },
+        {
+          "paceSecPerKm": 372.92864568639413,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 376.1120437337903,
+          "lowSpeedSec": 2,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 379.3088729452699,
+          "lowSpeedSec": 8,
+          "skippedBeforeSec": 1
+        },
+        {
+          "paceSecPerKm": 383.68054960218404,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 336.6758455277009,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 355.26325349188363,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 327.43627293702707,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 1
+        },
+        {
+          "paceSecPerKm": 346.1125205526072,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 390.8750170825353,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 370.6191050467505,
+          "lowSpeedSec": 1,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 371.88953899678444,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 132
+        },
+        {
+          "paceSecPerKm": 347.2524863281223,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 407.32165677620367,
+          "lowSpeedSec": 12,
+          "skippedBeforeSec": 3
+        },
+        {
+          "paceSecPerKm": 352.84073350386177,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 365.452935405312,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 336.686281925838,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 336.92831905936674,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 373.2976808357957,
+          "lowSpeedSec": 2,
+          "skippedBeforeSec": 23
+        },
+        {
+          "paceSecPerKm": 319.8840473819687,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 356.42328482198894,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 292
+        },
+        {
+          "paceSecPerKm": 430.1173436300762,
+          "lowSpeedSec": 6,
+          "skippedBeforeSec": 90
+        },
+        {
+          "paceSecPerKm": 316.8131980060249,
+          "lowSpeedSec": 1,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 364.9962041408814,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 354.5940344425382,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        },
+        {
+          "paceSecPerKm": 520.3895105272929,
+          "lowSpeedSec": 19,
+          "skippedBeforeSec": 1
+        },
+        {
+          "paceSecPerKm": 329.1362586845674,
+          "lowSpeedSec": 2,
+          "skippedBeforeSec": 18
+        },
+        {
+          "paceSecPerKm": 341.1919389784893,
+          "lowSpeedSec": 2,
+          "skippedBeforeSec": 24
+        },
+        {
+          "paceSecPerKm": 388.2944078336063,
+          "lowSpeedSec": 1,
+          "skippedBeforeSec": 20
+        },
+        {
+          "paceSecPerKm": 360.80208540868153,
+          "lowSpeedSec": 0,
+          "skippedBeforeSec": 0
+        }
+      ],
+      "hrZoneSec": [
+        1121,
+        1584,
+        0,
+        0
+      ],
+      "pbElapsedPaceSecPerKm": {
+        "400m": 319.417912669976,
+        "1K": 327.1031496098605,
+        "5K": 389.7617007394265
+      },
+      "pbQuality": {
+        "repeatedShare": 0,
+        "movingShare": 0.8096378329841365,
+        "maxSegmentKph": 16.560000000000016,
+        "hasTeleportGap": false
+      },
+      "activityType": "running",
+      "geo": {
+        "status": "nominatim",
+        "label": {
+          "countryCode": "US",
+          "country": "United States",
+          "stateCode": "NY",
+          "state": "New York",
+          "county": "Kings County",
+          "city": "Brooklyn"
+        },
+        "split": [
+          {
+            "countryCode": "US",
+            "country": "United States",
+            "stateCode": "NY",
+            "state": "New York",
+            "city": "Brooklyn",
+            "minutes": 45
+          }
+        ]
+      }
+    }
   }
 };
